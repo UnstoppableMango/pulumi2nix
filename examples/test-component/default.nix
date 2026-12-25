@@ -19,7 +19,7 @@
       nodejs = {
         languagePlugin = pkgs.pulumiPackages.pulumi-nodejs;
         lockFile = ./generated-sdk/nodejs/package-lock.json;
-        npmDepsHash = "sha256-ebZnHsFQZFJ18CNLqRqN3iZ8mfL6wKeTTJJO7F9eV3I=";
+        npmDepsHash = "sha256-D2cT4Aq24CHSVS/Pl/KSerA+dMqlB+nRsIhje3DWzQQ=";
       };
 
       go = {
